@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Derrick Ayaya is a frontend developer who builds thoughtful digital experiences."
+    />
+    <meta name="theme-color" content="#111210" />
+    <title>Derrick Ayaya — Designer &amp; Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Derrick Ayaya, home">DA<span>.</span></a>
+      <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a class="nav-contact" href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme">
+          <span class="theme-icon" aria-hidden="true">☼</span>
+          <span class="theme-label">Light theme</span>
+        </button>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero page-width" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR SELECT PROJECTS</p>
+          <h1>Making the web<br />feel a little more <span>human.</span></h1>
+          <p class="hero-intro">
+            Hey, I’m Derrick — a designer-minded developer building thoughtful digital experiences
+            with a little extra care.
+          </p>
+          <a class="text-link" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-art" aria-label="Abstract green and lavender gradient artwork" role="img">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-core"></div>
+          <span class="art-label">DESIGN<br />MEETS<br />DETAIL</span>
+          <span class="art-index">001 — 024</span>
+        </div>
+        <div class="hero-meta">
+          <span>INDEPENDENT CREATIVE DEVELOPER</span>
+          <span>BASED IN BROOKLYN, NY <i aria-hidden="true">↗</i></span>
+        </div>
+      </section>
+
+      <section class="work-section section-shell" id="work">
+        <div class="section-heading page-width">
+          <div>
+            <p class="eyebrow">A FEW RECENT FAVORITES</p>
+            <h2>Selected work<span class="accent">.</span></h2>
+          </div>
+          <p class="section-note">A mix of curious ideas, good people,<br />and pixels in the right place.</p>
+        </div>
+
+        <div class="project-grid page-width">
+          <article class="project-card project-large">
+            <a class="project-visual visual-grove" href="#contact" aria-label="Discuss a project like Grove">
+              <div class="grove-window">
+                <span class="mock-logo">grove<span>®</span></span>
+                <span class="mock-nav">SHOP &nbsp; OUR STORY &nbsp; JOURNAL</span>
+                <span class="grove-title">Good things<br />grow here.</span>
+                <span class="grove-cta">EXPLORE THE COLLECTION ↗</span>
+                <div class="grove-shape shape-one"></div>
+                <div class="grove-shape shape-two"></div>
+                <div class="grove-shape shape-three"></div>
+              </div>
+              <span class="visual-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>Grove &amp; Gather</h3><p>A calmer kind of commerce.</p></div>
+              <span class="project-type">BRAND · E-COMMERCE</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a class="project-visual visual-sunday" href="#contact" aria-label="Discuss a project like Sunday">
+              <div class="sunday-card">
+                <span class="sunday-kicker">A LITTLE SPACE FOR YOU</span>
+                <span class="sunday-title">Make room<br />for Sunday.</span>
+                <span class="sunday-sun"></span>
+                <span class="sunday-bottom">SUNDAY STUDIO &nbsp; · &nbsp; 2024</span>
+              </div>
+              <span class="visual-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>Sunday Studio</h3><p>A home for slower mornings.</p></div>
+              <span class="project-type">ART DIRECTION · WEB</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <a class="project-visual visual-fieldnotes" href="#contact" aria-label="Discuss a project like Fieldnotes">
+              <div class="fieldnotes-card">
+                <span class="fieldnotes-label">FIELDNOTES / VOL. 08</span>
+                <span class="fieldnotes-title">Find your<br />own way out.</span>
+                <div class="fieldnotes-trail"></div>
+                <span class="fieldnotes-coordinate">45°31' N &nbsp; 122°40' W</span>
+              </div>
+              <span class="visual-arrow" aria-hidden="true">↗</span>
+            </a>
+            <div class="project-info">
+              <div><h3>Fieldnotes</h3><p>Maps for the in-between.</p></div>
+              <span class="project-type">PRODUCT · DEVELOPMENT</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="about-section page-width" id="about">
+        <div class="about-label">
+          <p class="eyebrow">A LITTLE ABOUT ME</p>
+          <span class="about-number">01 / 02</span>
+        </div>
+        <div class="about-content">
+          <h2>Equal parts big-picture thinker and pixel-level <span>perfectionist.</span></h2>
+          <div class="about-bottom">
+            <p>
+              I partner with kind people to turn ambitious ideas into useful, memorable things
+              for the web. From first sketch to final detail, I care about how it works just as
+              much as how it feels.
+            </p>
+            <div class="toolbox">
+              <span>WHAT I BRING</span>
+              <p>Creative development &nbsp;·&nbsp; UI design<br />Art direction &nbsp;·&nbsp; Prototyping</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-inner page-width">
+          <p class="eyebrow">HAVE A GOOD ONE IN MIND?</p>
+          <h2>Let’s make<br />something <span>matter.</span></h2>
+          <a class="contact-button" href="mailto:hello@example.com">
+            Start a conversation <span aria-hidden="true">↗</span>
+          </a>
+          <div class="contact-footer">
+            <span>OR FIND ME AROUND THE INTERNET</span>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+              <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Instagram ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="wordmark" href="#home" aria-label="Back to top">DA<span>.</span></a>
+      <span>DESIGNED WITH INTENTION, BUILT WITH CARE.</span>
+      <span>© <span id="current-year"></span> DERRICK AYAYA</span>
+    </footer>
+  </body>
+</html>
