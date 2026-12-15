@@ -1,6 +1,6 @@
-# Derrick Ayaya — Portfolio
+# Agentic coding in VS Code — Portfolio
 
-A responsive personal portfolio built with plain HTML, CSS, and JavaScript. It introduces Derrick Ayaya, showcases selected project concepts, and provides contact and social links.
+A responsive personal portfolio built with AI agents in Visual Studio Code using plain HTML, CSS, and JavaScript. It introduces the developer, showcases selected project concepts, and provides contact and social links.
 
 ## Features
 
